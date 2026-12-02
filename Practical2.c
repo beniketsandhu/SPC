@@ -13,3 +13,4 @@ int main(void)
     /* return 0 tells the OS that the program ended successfully */
     return 0;
 }
+Conclusion: The program printed "Hello, C!" and the comments had no effect on the output, since the compiler ignores them. This confirms the basic structure of a C program: header, main(), statements and return.
