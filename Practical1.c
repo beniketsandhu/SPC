@@ -9,3 +9,4 @@ int main()
     printf("Hello, World!\n");
     return 0;
 }
+Conclusion: The program compiled with gcc and ran without errors, printing "Hello, World!". This confirms that the C compiler and IDE are set up correctly and that the compile, link and run flow works.
