@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 1429 >>
+stream
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 754 Td (#include <stdio.h>) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 739 Td () Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 724 Td (int main\(void\) {) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 709 Td (    int a = 5, b = 5;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 694 Td (    int result_pre, result_post;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 679 Td (    result_pre = ++a;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 664 Td (    result_post = b++;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 649 Td (    printf\("Pre-increment:  a = %d, result = %d\\n", a, result_pre\);) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 634 Td (    printf\("Post-increment: b = %d, result = %d\\n", b, result_post\);) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 619 Td () Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 604 Td (    int c = 5, d = 5;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 589 Td (    int result_pre_dec, result_post_dec;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 574 Td (    result_pre_dec = --c;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 559 Td (    result_post_dec = d--;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 544 Td (    printf\("Pre-decrement:  c = %d, result = %d\\n", c, result_pre_dec\);) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 529 Td (    printf\("Post-decrement: d = %d, result = %d\\n", d, result_post_dec\);) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 514 Td (    return 0;) Tj ET
+0.04 0.08 0.12 rg
+BT /F1 9 Tf 44 499 Td (}) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1790
+%%EOF
