@@ -1,7 +1,4 @@
-Experiment No. 35-36.
-Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
-Concept Used: Jump statements: break exits the nearest loop or switch, continue skips the rest of the current iteration, and goto transfers control to a labelled statement. Even numbers are those with num % 2 == 0.
-Program:
+
 #include <stdio.h>
 
 int main()
@@ -50,4 +47,4 @@ repeat:
 }
 
  
-Conclusion: The first 10 Fibonacci numbers were printed and the sum of even numbers up to 20 was 110. continue skipped 3 and break stopped the loop at 8 (1 2 4 5 6 7), and goto repeated the print for 1 to 5.
+
