@@ -1,7 +1,4 @@
-Experiment No. 9-10.
-Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
-Concept Used: A variable is a named memory location whose value can change; a constant (const or #define) cannot change. Identifiers must start with a letter or underscore and are case-sensitive. A global variable is visible in the whole program, while a local variable is visible only inside the block where it is declared.
-Program:
+
 #include <stdio.h>
 
 int globalCount = 100;          // global variable
@@ -27,4 +24,4 @@ int main()
     return 0;
 }
 
-Conclusion: Variables of type int, float and char and a constant were printed correctly. The local variable inside the block hid the global one (5 against 100), and the global value of 100 returned after the block, which shows variable scope.
+
