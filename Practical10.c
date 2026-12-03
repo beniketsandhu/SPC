@@ -1,7 +1,4 @@
-Experiment No. 19-20.
-Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
-Concept Used: Decision-making statements: if, if-else and the else-if ladder test conditions from top to bottom and execute the first true block. The switch-case statement selects one of many blocks based on the value of an integer/char expression; break prevents fall-through and default handles all other cases.
-Program:
+
 #include <stdio.h>
 
 int main()
@@ -38,4 +35,3 @@ int main()
     }
     return 0;
 }
-Conclusion: For marks of 82 the else-if ladder selected Grade B and the switch-case displayed the remark "Very Good". The ladder runs the first true condition, and the switch maps the grade to its remark
