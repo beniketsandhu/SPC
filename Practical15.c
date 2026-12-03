@@ -1,7 +1,4 @@
-Experiment No. 29-30.
-Aim: Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero
-Concept Used: The switch statement compares an expression with several case constants. Several cases can share one block (case 'a': case 'e': ...). For range checking such as sign of a number, the expression (num > 0) - (num < 0) or num/abs(num) is used to get a constant value for the switch.
-Program:
+
 #include <stdio.h>
 
 int main()
@@ -41,5 +38,4 @@ int main()
 }
 
 
- 
-Conclusion: The switch-case correctly identified 'e' as a vowel and -25 as a negative number. Grouped case labels handled all the vowels, and the (num > 0) - (num < 0) expression gave a constant that the switch could use for the sign.
+
