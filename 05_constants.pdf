@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1345 >>
+stream
+0.04 0.12 0.22 rg
+BT /F1 23 Tf 48 738 Td (5. Constants) Tj ET
+0.35 0.42 0.5 rg
+BT /F1 10 Tf 48 712 Td (C Programming Study Notes) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 668 Td (A constant is a value intended to stay fixed during program execution.) Tj ET
+0.10 0.35 0.62 rg
+BT /F1 12 Tf 52 648 Td (Common types:) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 626 Td (Integer: 10, -25, 0 \(whole numbers\).) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 606 Td (Floating-point: 3.14, -0.5 \(numbers with a decimal point\).) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 586 Td (Character: 'A', '9', '$' \(one character in single quotes\).) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 566 Td (String: "Hello" \(characters in double quotes\).) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 546 Td (Enumeration: enum { RED, GREEN } \(named integer values\).) Tj ET
+0.10 0.35 0.62 rg
+BT /F1 12 Tf 52 526 Td (Ways to define constants:) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 504 Td (#define PI 3.14159) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 484 Td (const float PI2 = 3.14159f;) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 464 Td (#define is replaced by the preprocessor before compilation. A const object has a type and should not be modified through that name.) Tj ET
+0.82 0.86 0.9 RG 48 54 m 564 54 l S
+0.45 0.5 0.56 rg
+BT /F1 9 Tf 48 35 Td (C Programming Basics) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1708
+%%EOF

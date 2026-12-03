@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1427 >>
+stream
+0.04 0.12 0.22 rg
+BT /F1 23 Tf 48 738 Td (4. Variables) Tj ET
+0.35 0.42 0.5 rg
+BT /F1 10 Tf 48 712 Td (C Programming Study Notes) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 668 Td (A variable is a named memory location used to store a value that can change while a program runs. It has a name, a data type, and a stored value.) Tj ET
+0.10 0.35 0.62 rg
+BT /F1 12 Tf 52 648 Td (Declaration and assignment:) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 626 Td (int age;          // declaration) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 606 Td (age = 20;         // assignment) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 586 Td (int marks = 90;   // declaration and initialization) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 566 Td (marks = 95;       // update the value) Tj ET
+0.10 0.35 0.62 rg
+BT /F1 12 Tf 52 546 Td (Types by scope or lifetime:) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 524 Td (Local: declared inside a function or block; usable there.) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 504 Td (Global: declared outside functions; generally accessible throughout the file.) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 484 Td (Static: retains its value between function calls.) Tj ET
+0.12 0.16 0.2 rg
+BT /F1 10.5 Tf 58 464 Td (Register: suggests register storage for a local variable; the compiler may ignore the suggestion.) Tj ET
+0.82 0.86 0.9 RG 48 54 m 564 54 l S
+0.45 0.5 0.56 rg
+BT /F1 9 Tf 48 35 Td (C Programming Basics) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1790
+%%EOF
