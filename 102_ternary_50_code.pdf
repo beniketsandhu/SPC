@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 786 >>
+stream
+0 0 0 rg
+BT /F1 8.5 Tf 36 754 Td (#include <stdio.h>) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 740 Td (int main\(void\) {) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 726 Td ( double a,b,result; char op; scanf\("%lf %c %lf",&a,&op,&b\);) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 712 Td ( int valid=op=='+'||op=='-'||op=='*'||op=='/';) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 698 Td ( int zero=op=='/'&&b==0;) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 684 Td ( result=valid&&!zero?\(op=='+'?a+b:op=='-'?a-b:op=='*'?a*b:a/b\):0;) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 670 Td ( valid?\(zero?printf\("Cannot divide by zero\\n"\):) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 656 Td ( printf\("Result = %.2f\\n",result\)\):printf\("Invalid operator\\n"\);) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 642 Td ( return 0;) Tj ET
+0 0 0 rg
+BT /F1 8.5 Tf 36 628 Td (}) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1146
+%%EOF
