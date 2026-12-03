@@ -1,7 +1,4 @@
-Experiment No. 43-44.
-Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
-Concept Used: An array stores multiple values of the same type in contiguous memory and is accessed by index starting from 0. A two-dimensional array is declared as a[rows][cols] and is processed with nested loops. For matrix addition, C[i][j] = A[i][j] + B[i][j].
-Program:
+
 #include <stdio.h>
 
 int main()
@@ -49,4 +46,3 @@ int main()
 
 
  
-Conclusion: For the marks 56, 78, 90, 45 and 67 the total is 336, the average is 67.20, the highest is 90 and the lowest is 45. The 2D array addition gave the matrix [6 8; 10 12], so each element is the sum of the corresponding elements of A and B.
