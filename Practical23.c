@@ -1,7 +1,4 @@
-Experiment No. 45-46.
-Aim: Practice while an array of integers is given, find all duplicates in the array.
-Concept Used: Each element is compared with all the elements after it using nested loops. A flag/visited array avoids reporting the same duplicate more than once. Time complexity of this approach is O(n^2).
-Program:
+
 #include <stdio.h>
 
 int main()
@@ -42,4 +39,3 @@ int main()
 }
 
 
-Conclusion: For the input 4 7 2 4 9 7 1 4 5 the program found 4 and 7 as the duplicate elements. The visited array made sure each duplicate was reported only once.
