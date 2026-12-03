@@ -1,7 +1,4 @@
-Experiment No. 39-40.
-Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
-Concept Used: Functions use function declaration (prototype), definition and call. Parameters can be passed by value (a copy is passed) or by address using pointers. Swapping two numbers needs call by reference, i.e. passing the addresses with & and receiving them in pointer parameters.
-Program:
+
 #include <stdio.h>
 
 long factorial(int n);
@@ -56,4 +53,3 @@ void swap(int *x, int *y)
 
 
  
-Conclusion: For the input 7, the factorial is 5040 and 7 was reported as prime. The swap() function, which uses pointers (call by reference), exchanged 15 and 40 correctly, whereas call by value would not have done so.
