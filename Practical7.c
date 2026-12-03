@@ -1,7 +1,4 @@
-Experiment No. 13-14.
-Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
-Concept Used: Operators in C: arithmetic (+ - * / %), relational (< > <= >= == !=), logical (&& || !), assignment (= += -= *=), increment/decrement (++ --) and bitwise (& | ^ ~ << >>) operators. Relational and logical expressions return 1 for true and 0 for false.
-Program:
+
 #include <stdio.h>
 
 int main()
@@ -48,4 +45,3 @@ int main()
     printf("a >> 1 = %d\n", a >> 1);
     return 0;
 }
-Conclusion: All the operator types worked as expected: 12 / 5 = 2 and 12 % 5 = 2, relational and logical results are 1 or 0, and x++ and ++x differ in when the value is updated. Bitwise results were a & b = 4, a | b = 13, a ^ b = 9, ~a = -13, a << 1 = 24 and a >> 1 = 6.
