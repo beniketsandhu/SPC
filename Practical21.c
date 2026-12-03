@@ -1,7 +1,4 @@
-Experiment No. 41-42.
-Aim: Experiment with auto, static, register, and extern variables.
-Concept Used: Storage classes decide the scope, lifetime and default value of a variable. auto: local, created on each function call. static: keeps its value between function calls (initialised once). register: requests storage in a CPU register for fast access. extern: refers to a global variable defined elsewhere.
-Program:
+
 #include <stdio.h>
 
 int globalVar = 50;              // defined here, used through extern
@@ -30,4 +27,3 @@ int main()
 
 
  
-Conclusion: The auto variable was re-created on every call and always printed 1, while the static variable kept its value between calls (1, 2, 3). The extern variable globalVar was accessed correctly with the value 50.
