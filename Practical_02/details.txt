@@ -1,0 +1,4 @@
+Practical 02: C Program Structure and Comments
+
+Aim
+Print a greeting and demonstrate the basic structure of a C program, including comments.

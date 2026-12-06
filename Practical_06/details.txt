@@ -1,0 +1,4 @@
+Practical 06: Data Type Sizes and Arithmetic
+
+Aim
+Display the sizes of common C data types and demonstrate arithmetic expressions.

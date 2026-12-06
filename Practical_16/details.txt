@@ -1,0 +1,4 @@
+Practical 16: Star Patterns
+
+Aim
+Use nested loops to print two star patterns.

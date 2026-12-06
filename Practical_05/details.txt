@@ -1,0 +1,4 @@
+Practical 05: Variables, Constants, and Scope
+
+Aim
+Demonstrate variables, constants, data types, and local and global scope.

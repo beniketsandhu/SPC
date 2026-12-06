@@ -1,0 +1,4 @@
+Practical 13: Count and Reverse Digits
+
+Aim
+Count the digits of an integer and display its reverse.

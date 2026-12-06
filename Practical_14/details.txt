@@ -1,0 +1,4 @@
+Practical 14: Fibonacci Series
+
+Aim
+Generate and display a Fibonacci series for the requested number of terms.

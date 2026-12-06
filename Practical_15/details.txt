@@ -1,0 +1,4 @@
+Practical 15: Vowel, Consonant, and Number Sign
+
+Aim
+Use selection statements to identify vowels or consonants and classify a number as positive, negative, or zero.

@@ -1,0 +1,4 @@
+Practical 23: Find Duplicate Array Elements
+
+Aim
+Use an array to identify and print duplicate values.

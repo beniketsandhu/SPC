@@ -1,0 +1,4 @@
+Practical 20: Functions: Factorial, Prime Check, and Swap
+
+Aim
+Use functions to calculate a factorial, check for a prime number, and swap two values.

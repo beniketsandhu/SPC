@@ -1,0 +1,4 @@
+Practical 21: C Storage Classes
+
+Aim
+Demonstrate auto, static, extern, and register storage classes.

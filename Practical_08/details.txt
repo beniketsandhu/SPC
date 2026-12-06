@@ -1,0 +1,4 @@
+Practical 08: Conditional Operator and Type Casting
+
+Aim
+Find the largest of three values with the conditional operator and demonstrate type casting.

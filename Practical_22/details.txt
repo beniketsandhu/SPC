@@ -1,0 +1,4 @@
+Practical 22: Arrays, Student Marks, and Matrices
+
+Aim
+Use one-dimensional and two-dimensional arrays to summarize marks and process matrices.

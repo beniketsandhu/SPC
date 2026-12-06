@@ -1,0 +1,4 @@
+Practical 10: If-Else and Switch Grade Calculator
+
+Aim
+Assign a grade from a mark using if-else statements and display a remark with switch.

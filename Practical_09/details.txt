@@ -1,0 +1,4 @@
+Practical 09: Mathematical Expressions
+
+Aim
+Evaluate mathematical expressions using formulas and the square root function.

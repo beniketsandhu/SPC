@@ -1,0 +1,4 @@
+Practical 12: Armstrong Number
+
+Aim
+Use loops and arithmetic to determine whether a number is an Armstrong number.

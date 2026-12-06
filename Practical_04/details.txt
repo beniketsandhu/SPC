@@ -1,0 +1,4 @@
+Practical 04: Student Details and Marks
+
+Aim
+Read student information and three marks, then calculate the total and percentage.

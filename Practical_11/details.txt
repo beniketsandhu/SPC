@@ -1,0 +1,4 @@
+Practical 11: Sum of Natural Numbers
+
+Aim
+Use a while loop to calculate the sum of the first n natural numbers.

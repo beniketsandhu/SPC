@@ -1,0 +1,4 @@
+Practical 07: C Operators
+
+Aim
+Demonstrate arithmetic, relational, logical, and assignment operators.

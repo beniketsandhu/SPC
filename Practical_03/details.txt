@@ -1,0 +1,4 @@
+Practical 03: Preprocessor Directives, Macros, and Constants
+
+Aim
+Use preprocessor directives and macros to calculate a circle's area and circumference.
